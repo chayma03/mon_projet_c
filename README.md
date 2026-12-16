@@ -1,12 +1,9 @@
-# Calculatrice en C
+#Calculatrice en C
 
-## Description
-Projet de calculatrice simple en langage C.
+##Description
+        Projet de calculatrice simple en langage C.Projet d exemple pour apprendre Git et GitHub.
 
-## Operations
-- Addition
-- Soustraction
-- Multiplication
-- Division
+    ##Operations -
+    Addition - Soustraction - Multiplication - Division
 
-## Auteur chayma
+    ##Auteur Chayma
