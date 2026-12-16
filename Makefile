@@ -1,7 +1,7 @@
 CC = gcc
 CFLAGS = -Wall -Wextra -I./include
 TARGET = calculatrice
-SRC = src/main.c
+SRC = src/main.c src/operations.c
 OBJ = $(SRC:.c=.o)
 
 all: $(TARGET)

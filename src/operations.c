@@ -22,3 +22,16 @@ float division(int a, int b)
 
     return (float)a / b;
 }
+int puissance(int base, int exposant)
+{
+    if (exposant < 0)
+    {
+        return 0;
+    }
+    int resultat = 1;
+    for (int i = 0; i < exposant; i++)
+    {
+        resultat *= base;
+    }
+    return resultat;
+}

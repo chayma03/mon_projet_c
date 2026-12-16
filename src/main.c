@@ -24,7 +24,7 @@ int main()
     {
         printf("Division : Division par zero impossible\n");
     }
-
+    printf("Puissance: %d^%d = %d\n", x, y, puissance(x, y));
     // Test avec d'autres valeurs
     printf("\n--- Test avec nouvelles valeurs ---\n");
 
