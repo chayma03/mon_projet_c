@@ -27,7 +27,7 @@ int main()
     printf("Puissance: %d^%d = %d\n", x, y, puissance(x, y));
     // Test avec d'autres valeurs
     printf("\n--- Test avec nouvelles valeurs ---\n");
-
+    printf("Puissance : %d^%d = %d\n", x, y, puissance(x, y));
     x = 15;
     y = 3;
 
